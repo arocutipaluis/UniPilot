@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "term": "2027-Verano",
+  "wakeUpLeadMinutes": 75,
+  "courses": [
+    {
+      "id": "mat-1",
+      "code": "100000I1N2",
+      "name": "Matemática I",
+      "credits": 3,
+      "modality": "LIVE",
+      "totalSessions": 16,
+      "maxAbsencesAllowed": 4,
+      "currentAbsences": 0,
+      "schedule": [
+        {
+          "dayOfWeek": 1,
+          "startTime": "08:30",
+          "endTime": "11:30"
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "08:30",
+          "endTime": "11:30"
+        }
+      ]
+    },
+    {
+      "id": "alg-1",
+      "code": "100000SI12",
+      "name": "Principios de Algoritmos",
+      "credits": 2,
+      "modality": "LIVE",
+      "totalSessions": 8,
+      "maxAbsencesAllowed": 2,
+      "currentAbsences": 0,
+      "schedule": [
+        {
+          "dayOfWeek": 5,
+          "startTime": "08:30",
+          "endTime": "11:30"
+        }
+      ]
+    },
+    {
+      "id": "ivu-1",
+      "code": "100000VU02",
+      "name": "Introducción a la Vida Universitaria",
+      "credits": 2,
+      "modality": "LIVE",
+      "totalSessions": 8,
+      "maxAbsencesAllowed": 2,
+      "currentAbsences": 0,
+      "schedule": [
+        {
+          "dayOfWeek": 3,
+          "startTime": "11:45",
+          "endTime": "14:45"
+        }
+      ]
+    },
+    {
+      "id": "crt-1",
+      "code": "100000AL01",
+      "name": "Comprensión y Redacción de Textos I",
+      "credits": 4,
+      "modality": "ASYNC_24_7",
+      "totalSessions": 8,
+      "maxAbsencesAllowed": 0,
+      "currentAbsences": 0,
+      "schedule": [
+        {
+          "dayOfWeek": 2,
+          "startTime": "08:30",
+          "endTime": "11:30"
+        }
+      ]
+    }
+  ],
+  "assessments": []
+}
