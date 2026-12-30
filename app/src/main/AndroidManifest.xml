@@ -32,10 +32,36 @@
             android:screenOrientation="portrait"
             android:theme="@style/Theme.UniPilot" />
 
+        <activity
+            android:name=".ui.focus.ShieldBreakActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.UniPilot" />
+
         <service
             android:name=".service.alarm.MorningAlarmService"
             android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
+
+        <service
+            android:name=".service.focus.FocusSessionService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Academic classroom focus session timer and non-kiosk shield break" />
+        </service>
+
+        <service
+            android:name=".service.focus.DistractionNotificationListener"
+            android:exported="true"
+            android:label="@string/notification_listener_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
 
         <receiver
             android:name=".service.alarm.MorningAlarmReceiver"
